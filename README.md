@@ -75,3 +75,9 @@ Note: in a non-orthogonal basis the local e-ph self-energy is still conserving, 
 6. ☐ off-diagonal (inter-block) self-energies, k-point sampling for 2D/3D leads
 7. ☐ performance: Numba/CuPy kernels, MPI over energies, Anderson mixing
 8. ☐ Hartree / Poisson feedback, thermoelectric and phonon-drag outputs
+
+## Author
+
+**Gokaran Shukla** — computational condensed matter physicist
+
+[GitHub](https://github.com/Gokaran-Shukla) · [Website](https://gokaran-shukla.github.io) · [Google Scholar](https://scholar.google.com/citations?user=ChR9ktYAAAAJ) · [ORCID](https://orcid.org/0000-0001-9332-3332)
