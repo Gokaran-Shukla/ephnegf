@@ -8,3 +8,6 @@ authors:
     given-names: Gokaran
     orcid: "https://orcid.org/0000-0001-9332-3332"
 repository-code: "https://github.com/Gokaran-Shukla/ephnegf"
+license:
+  - CC-BY-4.0
+  - MIT
