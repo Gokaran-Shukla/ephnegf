@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+type: software
+title: "ephnegf — coupled electron–phonon NEGF from scratch"
+abstract: "Self-consistent Born approximation (SCBA) for electrons and phonons out of equilibrium, with block-tridiagonal recursive Green's functions (RGF) for both subsystems."
+authors:
+  - family-names: Shukla
+    given-names: Gokaran
+    orcid: "https://orcid.org/0000-0001-9332-3332"
+repository-code: "https://github.com/Gokaran-Shukla/ephnegf"
